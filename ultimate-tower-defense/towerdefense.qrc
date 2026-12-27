@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>tower_defense_menu.png</file>
+        <file>sounds/background_music.wav</file>
+        <file>sounds/enemy_death.wav</file>
+        <file>sounds/game_over.wav</file>
+        <file>sounds/lifelost.wav</file>
+        <file>sounds/projectilehit.wav</file>
+        <file>sounds/tower_upgrade.flac</file>
+        <file>sounds/towerplace.wav</file>
+        <file>sounds/victory.wav</file>
+    </qresource>
+    <qresource prefix="/sounds"/>
+</RCC>
