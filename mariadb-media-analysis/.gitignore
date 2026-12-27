@@ -1,0 +1,7 @@
+*.sql
+!queries.sql
+!demo.sql
+*.sql.gz
+*.zip
+*.log
+.env
